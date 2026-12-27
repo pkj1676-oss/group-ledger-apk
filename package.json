@@ -1,1 +1,19 @@
+{
 
+  "name": "group-ledger-apk",
+
+  "version": "1.0.0",
+
+  "description": "독립형 멀티 계모임 계비장부",
+
+  "dependencies": {
+
+    "@capacitor/android": "^6.0.0",
+
+    "@capacitor/cli": "^6.0.0",
+
+    "@capacitor/core": "^6.0.0"
+
+  }
+
+}
